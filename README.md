@@ -1,6 +1,6 @@
 # Olá, eu sou o Victor! 👋
 
-Sou um **Desenvolvedor Full Stack** no início da minha jornada profissional, graduado em **Análise e Desenvolvimento de Sistemas (ADS)**. Passo boa parte do meu tempo estudando e construindo projetos práticos para consolidar meus conhecimentos tanto no Front-end quanto no Back-end.
+Sou um **Desenvolvedor Front End** no início da minha jornada profissional, graduado em **Análise e Desenvolvimento de Sistemas (ADS)**. Passo boa parte do meu tempo estudando e construindo projetos práticos para consolidar meus conhecimentos tanto no Front-end quanto no Back-end.
 
 ---
 
