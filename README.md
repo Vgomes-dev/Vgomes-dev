@@ -5,7 +5,7 @@ Sou um **Desenvolvedor Front End** no início da minha jornada profissional, gra
 ---
 
 ### 🚀 Sobre mim
-
+* 🎓 **Formação:** Engenharia de Software em andamento.
 * 🎓 **Formação:** Graduação concluída em Análise e Desenvolvimento de Sistemas (ADS).
 * 💡 **Objetivo:** Aplicar meus conhecimentos em projetos reais e crescer profissionalmente.
 * 🌱 **Evolução contínua:** Atualmente estudando novas ferramentas e conceitos para expandir minha stack e criar aplicações ainda mais completas.
